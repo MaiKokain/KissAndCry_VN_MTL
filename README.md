@@ -2,7 +2,7 @@
 
 ### Details
 
-Extracted from build [24821451](https://steamdb.info/patchnotes/24821451/)
+Extracted from build [24821451](https://steamdb.info/patchnotes/24821451/) via [UABEANext](https://github.com/nesrak1/UABEANext)
 
 Translated with logfare.ai and OpenRouter free model
 
