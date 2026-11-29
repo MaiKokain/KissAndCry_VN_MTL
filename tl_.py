@@ -13,7 +13,7 @@ API_KEY=""
 API_URL="https://logfare.ai/v1/chat/completions"
 MODEL = "logfare/auto"
 BATCH_SIZE = 30
-TARGET_CHAPTER = "chapter06-resources.assets-5621.json"
+TARGET_CHAPTER = "chapter06-resources.assets-5621.json" # set to none to tl all file in extracted folder
 REQUEST_DELAY=4.0
 REQ_TIMEOUT=180
 # =================================================
